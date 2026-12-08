@@ -96,6 +96,7 @@ window.PORTFOLIO = {
     },
     {
      "k": "sahra",
+      "url": "https://mohasameh793-arch.github.io/sahra-party-games/",
      "pos": "center",
      "t": "Sahra Party Games",
      "ar": "سهرة",
@@ -142,6 +143,7 @@ window.PORTFOLIO = {
     },
     {
      "k": "cubley",
+      "url": "https://cubley.app/",
      "pos": "center",
      "t": "Cubley",
      "d": "A Minecraft building-guides website with accounts and an admin panel, plus an Android app shell.",
