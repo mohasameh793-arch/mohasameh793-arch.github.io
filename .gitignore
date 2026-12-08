@@ -1,0 +1,19 @@
+# Only the public site goes to GitHub
+/*
+!/.gitignore
+!/index.html
+!/data.js
+!/icons.js
+!/img/
+/img/*
+!/img/calc.jpg
+!/img/cubley.jpg
+!/img/fido2.jpg
+!/img/fitforge.jpg
+!/img/kuroos.jpg
+!/img/motionparty.jpg
+!/img/nabra.jpg
+!/img/nfcpanel.jpg
+!/img/phonedeck.jpg
+!/img/sahra.jpg
+!/img/wheel.jpg
