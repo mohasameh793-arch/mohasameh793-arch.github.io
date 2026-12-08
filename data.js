@@ -97,6 +97,7 @@ window.PORTFOLIO = {
     {
      "k": "sahra",
       "url": "https://mohasameh793-arch.github.io/sahra-party-games/",
+      "urlLabel": "Play it in your browser",
      "pos": "center",
      "t": "Sahra Party Games",
      "ar": "سهرة",
