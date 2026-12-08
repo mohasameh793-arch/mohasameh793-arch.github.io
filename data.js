@@ -78,6 +78,8 @@ window.PORTFOLIO = {
    "items": [
     {
      "k": "nabra",
+      "url": "https://nabra-site.vercel.app/",
+      "urlLabel": "Visit the website",
      "big": true,
      "pos": "center",
      "t": "Nabra",
