@@ -213,8 +213,34 @@ window.PORTFOLIO = {
   {
    "id": "web",
    "title": "Website designer",
-   "sub": "Sites for clients, events and my own launches.",
-   "items": []
+   "sub": "Sites that play and teach in the browser.",
+   "items": [
+    {
+     "k": "mlgame",
+     "t": "Machine Learning, the Game",
+     "d": "My computer project: a retro pixel platformer that explains machine learning, starring a pixel version of me in my own cloned voice, on a one-page site with a PRESS START button.",
+     "tags": ["Motion graphics", "Pixel art", "Voice clone", "GitHub Pages"],
+     "gh": "machine-learning-computer-project",
+     "url": "https://mohasameh793-arch.github.io/machine-learning-computer-project/",
+     "urlLabel": "Play it in your browser",
+     "status": "Live",
+     "live": true,
+     "img": "img/mlgame.jpg"
+    },
+    {
+     "k": "khuluq",
+     "t": "Khuluq al-Muslim",
+     "ar": "خُلُق المسلم",
+     "d": "A cartoon about good manners made for my little sister, starring her as a cartoon in her own cloned voice, with a website to watch it.",
+     "tags": ["Motion graphics", "Arabic", "Voice clone", "GitHub Pages"],
+     "gh": "khuluq-almuslim",
+     "url": "https://mohasameh793-arch.github.io/khuluq-almuslim/",
+     "urlLabel": "Watch it in your browser",
+     "status": "Live",
+     "live": true,
+     "img": "img/khuluq.jpg"
+    }
+   ]
   }
  ]
 };
